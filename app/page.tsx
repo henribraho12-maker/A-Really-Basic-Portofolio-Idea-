@@ -8,11 +8,11 @@ export default function Home() {
       </h1>
 
       <p className="text-zinc-300">
-        We are doing practices on this one! Stay Tuned
+        A Personal Portofolio For Myself!
       </p>
 
       <p className="text-zinc-300 font-bold mt-10">
-        This is the first page where I will be introducing things
+        This is the  page where I will be introducing myself
       </p>
 
       
